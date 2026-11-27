@@ -4,3 +4,9 @@
 // branch name must match with the git repo's one
 //git commit -m "message"
 //git push --set-upstream origin  
+
+
+//playwright framework setup
+//npm init playwright@latest- sets the framework
+//npx playwright install - install the browsers
+//npx playwright test -runs the test case
