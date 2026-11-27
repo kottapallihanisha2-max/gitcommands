@@ -1,4 +1,6 @@
 //git init
 //git add .
-// git commit
-//git remote add origin https://github.com/kottapallihanisha2-max/main.git 
+//git remote add origin https://github.com/kottapallihanisha2-max/main.git(give the repo url)
+// branch name must match with the git repo's one
+//git commit -m "message"
+//git push --set-upstream origin  
